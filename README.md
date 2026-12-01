@@ -2,8 +2,6 @@
 
 Polar Stack
 
-Polar Stack
-
 Cold. Carved for you. Custom web development that ships.
 
 Live Site <img width="1535" height="899" alt="image" src="https://github.com/user-attachments/assets/ade76700-5668-434a-be9b-d2d6c1ec5e7c" /><img width="1555" height="776" alt="image" src="https://github.com/user-attachments/assets/7d5ac821-35b6-480c-b2a1-36d8907fa71a" />D<img width="1608" height="804" alt="image" src="https://github.com/user-attachments/assets/6f1218cb-871b-41a9-ad9e-3866bf697519" /><img width="1009" height="785" alt="image" src="https://github.com/user-attachments/assets/98fbc943-4cbf-4a55-802d-e1128d467e8f" />
