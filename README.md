@@ -41,42 +41,10 @@ Every Polar Stack build, this one included, follows three principles:
 No templates. Everything is designed and coded from scratch.
 Performance is the baseline. Lighthouse scores must be 90 or higher.
 Clean code. It is typed, well documented and maintainable.
-Getting Started
-Prerequisites
-Node.js 18+
-npm, pnpm or yarn
-Installation
-bash
-# Clone the repo
-git clone https://github.com/<your-username>/<repo-name>.git
-cd <repo-name>
+License
 
-# Install dependencies
-npm install
+This is proprietary software. The repository is public for portfolio purposes only. The source code is not licensed for use, copying, modification, or distribution. See LICENSE.
 
-# Start the dev server at http://localhost:3000
-npm run dev
-Scripts
-Command	Description
-npm run dev	Start the local development server
-npm run build	Create an optimized production build
-npm run start	Serve the production build
-npm run lint	Run ESLint
-Environment Variables
-<!-- List any env vars here (e.g. form submission / email API keys), or delete this section -->
-
-Create a .env.local file in the project root:
-
-env
-# Example
-# CONTACT_FORM_API_KEY=your_key_here
-Project Structure
-<!-- Adjust to match your actual folders -->
-├── app/              # Routes, layouts and page sections
-├── components/       # Reusable UI components
-├── public/           # Static assets (images, icons)
-├── styles/           # Global styles
-└── ...
 Contact
 Website: polar-stack.com
 Phone: (714) 336-0671
